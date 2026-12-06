@@ -1,4 +1,4 @@
-
+# Snake Royale
 
 Snake Royale is a real-time, two-player arena game built with Python and Pygame. Challenge another player, dodge obstacles, and collect pies to recover health. Other players can watch the match live and cheer for either side.
 
